@@ -3,11 +3,13 @@ body{
     padding: 0px;
     background-color: rgb(192, 70, 70);
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+
 }
 
 #icon {
     width: 62px;
     height: 62px;
+    padding-bottom: 5px;
 }
 
 #navbar {
@@ -18,4 +20,29 @@ body{
     background-color: rgb(151, 21, 21); 
     color: rgb(253, 253, 253);  
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+#links {
+    padding: 10px;
+}
+
+#noticias{
+    text-align: center;
+    justify-content: space-around;
+    padding: 6px;
+}
+
+.noticia {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    color: aliceblue;
+    background-color: rgb(99, 30, 30);
+    border: 4px solid white;
+    border-radius: 15px;
+}
+
+.img_noticia{
+    width: 300px;
+    height: 300px;
+    border: 4px;
+    border-radius: 15px;
 }
